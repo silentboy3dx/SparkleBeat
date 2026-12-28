@@ -1,5 +1,10 @@
 # SparkleBeat
 
+<p align="center">
+    <img src="assets/sparklebeat.png" width="250"  height="250" alt="Picture of DJ SparkleBeat" />
+</p>
+
+
 This page contains links related to the Sparklebeat project. Some projects might be retired because they where written for 
 a version of sparklebeat no longer in service.
 
