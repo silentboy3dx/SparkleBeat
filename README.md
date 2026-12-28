@@ -8,8 +8,8 @@ a version of sparklebeat no longer in service.
 
 | Project Name | Description | Language | Status |
 |--------------|----------|-----------|--------|
-| [DJ SparkleBeat Streaming Code](https://github.com/silentboy3dx/sparkle-assets) | Streaming | Python | Retired |
-| [Sparkle Assets](https://github.com/silentboy3dx/sparkle-assets/tree/master) | (Game) Templating assets for OpenCV | Images | Active |
+| [DJ SparkleBeat Streaming Code](https://github.com/silentboy3dx/SparkleBeat-Streaming-Code) | Streaming | Python | Retired |
+| [Sparkle Assets](https://github.com/silentboy3dx/sparkle-assets) | (Game) Templating assets for OpenCV | Images | Active |
 
 
 
