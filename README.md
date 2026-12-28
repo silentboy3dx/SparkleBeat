@@ -15,6 +15,8 @@ a version of sparklebeat no longer in service.
 |--------------|----------|-----------|--------|
 | [DJ SparkleBeat Streaming Code](https://github.com/silentboy3dx/SparkleBeat-Streaming-Code) | Streaming | Python | Retired |
 | [Sparkle Assets](https://github.com/silentboy3dx/sparkle-assets) | (Game) Templating assets for OpenCV | Images | Active |
+| [LibGame](https://github.com/silentboy3dx/LibGame) | Game related code to make sparkle interact with the game | C++ | Active |
+| [LibOS](https://github.com/silentboy3dx/LibOS) | LibOS is a minimal library designed to expose typical OS-like features from a library, with a focus on desktop-related capabilities | C++ | Active |
 
 
 
